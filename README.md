@@ -1,6 +1,6 @@
 # hw02-profile
 
-
+```
 ჩემი მეორე დავალება
 ჩემი სახელი: კარლო
 ქალაქი: ბათუმი
@@ -10,3 +10,4 @@
 firstName: string
 age: number
 isStudent: boolean
+```
